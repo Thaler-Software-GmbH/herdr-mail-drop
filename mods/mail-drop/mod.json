@@ -1,0 +1,1 @@
+{ "place": "none", "title": "Mail Drop", "overlay": { "kind": "window", "width": 1, "height": 1, "at": "top", "frame": "none", "key": "mail-drop", "keep": true } }
