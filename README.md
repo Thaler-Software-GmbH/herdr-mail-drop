@@ -25,7 +25,7 @@ only, so without this you have to drop the mail in the Finder first and drag it 
 ## Install
 
 ```sh
-git clone https://github.com/rthaler/herdr-mail-drop.git
+git clone https://github.com/Thaler-Software-GmbH/herdr-mail-drop.git
 cd herdr-mail-drop
 ./scripts/install.sh
 ```
