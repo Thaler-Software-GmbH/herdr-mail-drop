@@ -1,9 +1,9 @@
-# Mail Drop
+# Herdr Mail Drop
 
-Drag a mail from Apple Mail onto the Herdr window and the path of its `.eml` file appears
-in the active terminal, without Enter.
+Apple Mail drag and drop to Herdr. Drag a mail onto the Herdr window and the path of its
+`.eml` file appears in the active terminal, ready for your agent. Enter is not pressed.
 
-![Mail Drop](preview.png)
+![Herdr Mail Drop](preview.png)
 
 ## To add it
 

@@ -1,5 +1,7 @@
 # Herdr Mail Drop
 
+**Apple Mail drag and drop to Herdr**
+
 ![A mail being dragged from Apple Mail onto a Herdr window, which shows "Paste into the active terminal"](preview.png)
 
 *Illustration with made-up mails.*
